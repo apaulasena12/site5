@@ -1,0 +1,363 @@
+/* ESTILO GERAL */
+html {
+    scroll-behavior: smooth; /* Adicionado para rolagem suave */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background-color: #000000;
+    height: 100vh;
+}
+
+h2.titulo {
+    color: #fff;
+    font-size: 38px;
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 4%;
+}
+
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+}
+
+.btn-contato button {
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #ffffff;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.btn-contato button:hover {
+    transform: scale(1.05);
+}
+
+/* ESTILO DO CABEÇALHO */
+.header{
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+header {
+    padding: 40px 4%;
+    border-bottom:  2px solid;
+    background-color: #000;
+    color: #fff;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.3s ease;
+    font-size: 20px;
+}
+   
+header a:hover {
+    color: #f0f8ff;
+    transform: scale(1.05);
+}
+    
+header nav ul {
+    list-style-type: none;
+    display: flex; 
+    gap: 70px;
+}
+
+/* ESTILO DO TOPO DO SITE */
+section.topo-do-site {
+    padding: 90px 4%;
+}
+
+.topo-do-site .flex {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+}
+
+.topo-do-site h1 {
+    color: #ffffff;
+    font-size: 25px;
+    line-height: 1.5;
+}
+
+.topo-do-site .txt-topo-site {
+    margin-top: 10px;
+}
+
+.topo-do-site .txt-topo-site p {
+    color: #fff;
+    margin: 40px 0;
+}
+
+.img-topo-site img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 20px;
+    margin-top: 0; 
+}
+
+/* ESTILO DAS HABILIDADES */
+.habilidades {
+    padding: 40px 4%;
+}
+
+.habilidades .habilidade-box {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(82, 80, 80, 0.2);
+    text-align: center;
+}
+
+.habilidades .habilidade-box i {
+    font-size: 50px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.habilidades .habilidade-box h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.texto-branco {
+    color: #fff;
+}
+
+.habilidades-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* ESTILO DA FORMAÇÃO */
+.formacao {
+    padding: 40px 4%;
+}
+
+.formacao-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.formacao-box {
+    background-color: #1a1a1a;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    flex: 1 1 300px;
+    max-width: 400px;
+    color: #fff;
+}
+
+.formacao-box i {
+    font-size: 50px;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.formacao-box h3 {
+    color: #ffffff;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* FORMULÁRIO DE CONTATO */
+section.formulario {
+    padding: 80px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form input, 
+form textarea {
+    width: 100%;
+    background-color: #303030ee;
+    border: none;
+    outline: none;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #fff;
+    font-size: 18px;
+}
+
+form textarea {
+    resize: none;
+}
+
+.btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.btn-enviar input {
+    cursor: pointer;
+    background-color: #ffffff;
+    color: #000;
+    font-weight: 600;
+    transition: transform 0.3s ease;
+}
+
+.btn-enviar input:hover {
+    transform: scale(1.05);
+}
+.habilidade-box :last-child{
+    flex: 1 1 100%;
+    max-width: 200px;
+    padding: 10px;
+    gap: 20px;
+}
+
+/* Rodapé */
+footer{
+    box-shadow: 0 0 40px 10px #302f2f;
+}
+.footer {
+  background-color: #000; /* fundo preto */
+  color: #fff;
+  text-align: center;
+  padding: 80px 0;
+  box-shadow: #dbd3d3;
+}
+
+.footer .social-icons {
+  margin-bottom: 10px;
+}
+
+.footer .social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #fff; /* círculo branco */
+  color: #000; /* ícone preto */
+  margin: 0 10px;
+  font-size: 24px;
+  transition: all 0.3s;
+  text-decoration: none;
+}
+
+.footer .social-icons a:hover {
+  background-color: #000; /* círculo preto */
+  color: #fff; /* ícone branco */
+  border: 2px solid #fff; /* opcional: borda branca */
+}
+
+.footer p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.social-icons-foto {
+    margin-top: 18spx;
+    text-align: center;
+}
+
+.social-icons-foto a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 55px;
+    border-radius: 50%;
+    background-color: #fff;
+    color: black;
+    margin: 0 8px;
+    font-size: 22px;
+    transition: all 0.3s;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease,}
+    
+
+.social-icons-foto a:hover {
+ transform: scale(1.1);
+ background-color: #000;
+color: #fff;      
+}
+
+/* teste responsivo para celulares */
+@media (max-width: 768px) {
+
+    /* CBECALHO */
+    header>.interface {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+    nav.menu-desktop ul {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    /* TOPO DOS ITE */
+    .topo-do-site .txt-topo-site h1 {
+        font-size: 20px;
+    }
+    .topo-do-site .flex{
+        gap: 20px;
+    }
+    /* HAB E FORMACAO RESPO */
+    .habilidade-box, .formacao-box {
+        max-width: 90%;
+    }
+
+    /* RODAPE */
+    .footer{
+        padding: 40px 20px;
+    }
+}
+
+/* TEST RESPON TABLETS */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .topo-do-site .txt-topo-site h1 {
+        font-size: 22px;
+    }
+    .flex{
+        gap: 40px;
+    }
+    .habilidade-box, .formacao-box {
+        max-width: 45%;
+    }
+}
